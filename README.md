@@ -3,7 +3,7 @@
 <!-- BACKEND_SERIES:START -->
 ## Spring Boot Development Series
 
-Related public projects from Java/JDBC foundations through Spring Boot APIs, observability, and applied AI backends, including the Python companion and async-refactor design. **The bold row is this repository.** Every project link opens `main`.
+Seven related foundation and practice projects, from Java/JDBC to Spring Boot APIs, monitoring, and security observability. **The bold row is this repository.** Every project link opens `main`.
 
 | Focus | Project | What it covers |
 | --- | --- | --- |
@@ -14,9 +14,6 @@ Related public projects from Java/JDBC foundations through Spring Boot APIs, obs
 | **JPA N+1 experiment · current project** | **[Spring Boot JPA N+1 Observability Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice/tree/main)** | Compare lazy loading with fetch join through Postman, SQL logs, and Prometheus SQL-count metrics. |
 | Integrated security observability | [AI Agent Security Observability Lab](https://github.com/ai-agent-orchestrator/ai-agent-security-observability-lab/tree/main) | Develop the N+1 cost-signal baseline into agent behavior metrics, combined risk patterns, and a guardrail-ready policy checker. |
 | Spring Boot + React integration | [Legal Procedure Viewer Assignment](https://github.com/ai-agent-orchestrator/legal-procedure-viewer-assignment/tree/main) | Legal reference APIs, a React viewer, JWT access rules, and Postman contracts. |
-| Applied AI backend | [Legal AI Intake System](https://github.com/ai-agent-orchestrator/legal-ai-intake-system/tree/main) | Legal intake workflows with layered security, staged cost accounting, failure handling, and an operator dashboard. |
-| Python companion | [Legal Intake FastAPI Lab](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab/tree/main) | FastAPI intake, security actions, and legal marketing workflows alongside the Spring-based projects. |
-| Async refactor design | [Spring Boot Virtual Threads + FastAPI asyncio](https://github.com/ai-agent-orchestrator/spring-fastapi-async-refactor/tree/main) | Design, study notes, and phase specifications for virtual threads, asyncio, timeouts, and concurrency limits. Implementation is separate from this design repository. |
 
 <!-- BACKEND_SERIES:END -->
 
