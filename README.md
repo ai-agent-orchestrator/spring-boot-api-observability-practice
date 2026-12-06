@@ -7,13 +7,13 @@ Seven related foundation and practice projects, from Java/JDBC to Spring Boot AP
 
 | Focus | Project | What it covers |
 | --- | --- | --- |
-| Java 21 foundation | [Cafe Order: JDBC/MySQL and Virtual Threads](https://github.com/ai-agent-orchestrator/java21-cafe-order-virtual-thread/tree/main) | Order persistence, JDBC CRUD, foreign keys, and virtual-thread execution traces. |
-| JSON request/response | [Spring Boot JSON RequestBody Practice](https://github.com/ai-agent-orchestrator/spring-boot-json-requestbody-practice/tree/main) | JSON-to-record DTO mapping, validation, controller/service separation, and virtual-thread request handling. |
-| Error contracts | [Spring Boot API Error Contract Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-error-contract-practice/tree/main) | Predictable JSON errors for validation, business rules, and external API failures, with error codes and trace IDs. |
-| Monitoring foundations | [Spring Boot REST API Monitoring Practice](https://github.com/ai-agent-orchestrator/spring-boot-rest-api-monitoring-practice/tree/main) | Actuator and Micrometer metrics, Prometheus collection, and the Grafana/alerting workflow. |
-| **JPA N+1 experiment · current project** | **[Spring Boot JPA N+1 Observability Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice/tree/main)** | Compare lazy loading with fetch join through Postman, SQL logs, and Prometheus SQL-count metrics. |
-| Integrated security observability | [AI Agent Security Observability Lab](https://github.com/ai-agent-orchestrator/ai-agent-security-observability-lab/tree/main) | Develop the N+1 cost-signal baseline into agent behavior metrics, combined risk patterns, and a guardrail-ready policy checker. |
-| Spring Boot + React integration | [Legal Procedure Viewer Assignment](https://github.com/ai-agent-orchestrator/legal-procedure-viewer-assignment/tree/main) | Legal reference APIs, a React viewer, JWT access rules, and Postman contracts. |
+| Java 21 foundation | [Cafe Order: JDBC/MySQL and Virtual Threads](https://github.com/ai-agent-orchestrator/java21-cafe-order-virtual-thread#readme) | Order persistence, JDBC CRUD, foreign keys, and virtual-thread execution traces. |
+| JSON request/response | [Spring Boot JSON RequestBody Practice](https://github.com/ai-agent-orchestrator/spring-boot-json-requestbody-practice#readme) | JSON-to-record DTO mapping, validation, controller/service separation, and virtual-thread request handling. |
+| Error contracts | [Spring Boot API Error Contract Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-error-contract-practice#readme) | Predictable JSON errors for validation, business rules, and external API failures, with error codes and trace IDs. |
+| Monitoring foundations | [Spring Boot REST API Monitoring Practice](https://github.com/ai-agent-orchestrator/spring-boot-rest-api-monitoring-practice#readme) | Actuator and Micrometer metrics, Prometheus collection, and the Grafana/alerting workflow. |
+| **JPA N+1 experiment · current project** | **[Spring Boot JPA N+1 Observability Practice](https://github.com/ai-agent-orchestrator/spring-boot-api-observability-practice#readme)** | Compare lazy loading with fetch join through Postman, SQL logs, and Prometheus SQL-count metrics. |
+| Integrated security observability | [AI Agent Security Observability Lab](https://github.com/ai-agent-orchestrator/ai-agent-security-observability-lab#readme) | Develop the N+1 cost-signal baseline into agent behavior metrics, combined risk patterns, and a guardrail-ready policy checker. |
+| Spring Boot + React integration | [Legal Procedure Viewer Assignment](https://github.com/ai-agent-orchestrator/legal-procedure-viewer-assignment#readme) | Legal reference APIs, a React viewer, JWT access rules, and Postman contracts. |
 
 <!-- BACKEND_SERIES:END -->
 
